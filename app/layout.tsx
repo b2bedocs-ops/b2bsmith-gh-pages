@@ -2,8 +2,8 @@ import "./globals.css";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Next.js on GitHub Pages',
-  description: 'Deploy your static Next.js site to GitHub Pages.',
+  title: 'B2B eDocs',
+  description: 'B2B eDocs streamlines the transmission of your supply chain and medical documents with end-to-end automation.',
 };
 
 export default function RootLayout({
